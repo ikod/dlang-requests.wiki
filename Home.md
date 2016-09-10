@@ -51,4 +51,5 @@ This request will give you the same response.
 Here is link to submodules docs: 
 * [package](http://htmlpreview.github.com/?https://github.com/ikod/dlang-requests/blob/master/docs/package.html) - simplest interface (both http and ftp requests)
 * [http](http://htmlpreview.github.com/?https://github.com/ikod/dlang-requests/blob/master/docs/http.html)
+* [ftp](http://htmlpreview.github.com/?https://github.com/ikod/dlang-requests/blob/master/docs/ftp.html)
 * [streams](http://htmlpreview.github.com/?https://github.com/ikod/dlang-requests/blob/master/docs/streams.html)
